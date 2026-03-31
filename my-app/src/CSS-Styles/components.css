@@ -1,0 +1,127 @@
+.logo {
+    
+
+      display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1251aa;
+
+  
+
+
+}
+
+.logo:hover {
+    color: rgb(255, 0, 0);
+}
+
+.logo h1{
+
+    font-family: cursive;
+
+  font-size: larger;
+  font-weight: bolder;
+}
+
+
+
+.profile-picture {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+
+.searchBar{
+
+  width: 470px;
+  
+  height: 40px;
+
+  padding: 10px; /* Adds 10px of padding on all sides */
+
+  /* Optional: use box-sizing to keep the input width consistent */
+  box-sizing: border-box; 
+
+  font-size: small;
+
+  border-radius: 15px;
+
+  cursor: pointer;
+
+
+
+  border: 3px solid transparent; /* Set an initial transparent border */
+
+  background-color: #112139;
+
+  color: brown;
+
+}
+
+.searchBar:focus{
+
+    outline: none;
+    border-color: rgb(0, 69, 160);
+  
+
+}
+
+.searchBar::placeholder{
+
+  padding-left: 30px;
+  
+  font-size: .9rem;
+
+
+   color: rgba(240, 248, 255, 0.459);
+
+
+}
+
+.search-container{
+ 
+  
+
+ position: relative;
+
+ 
+
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 20%;
+   
+  font-size: 1.5rem !important;
+  color: rgba(246, 251, 255, 0.459);
+
+}
+
+
+.navlabels{
+
+text-decoration: none;
+
+color: rgba(236, 235, 235, 0.267);
+
+display: flex;
+
+align-items: center;
+
+gap: 5px;
+
+}
+
+
+.post-media img{
+
+  min-width: 100%;
+  max-height: 400px;
+
+
+
+}
